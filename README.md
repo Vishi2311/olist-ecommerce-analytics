@@ -114,18 +114,15 @@ The `sql/olist_analysis.sql` file contains the main queries used for:
 ```text
 olist-ecommerce-analytics/
 ├── sql/
-│   └── Olist_Day1_SQL.sql 
-        Olist_Day2_SQL.sql 
-        Olist_Day4_SQL.sql 
-        Olist_Day5_SQL.sql
-├── powerbi/
-│   └── Olist_Ecommerce_Analytics.pbix
+│   ├── Olist_Day1_SQL.sql
+│   ├── Olist_Day2_SQL.sql
+│   ├── Olist_Day4_SQL.sql
+│   └── Olist_Day5_SQL.sql
 ├── screenshots/
 │   ├── dashboard_1.png
 │   ├── dashboard_2.png
 │   └── dashboard_3.png
 └── README.md
-```
 
 ## Resume Project Title
 
